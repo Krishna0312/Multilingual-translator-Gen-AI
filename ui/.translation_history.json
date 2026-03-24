@@ -1,0 +1,16 @@
+[
+  {
+    "src": "English",
+    "tgt": "French",
+    "input": "Hello there! I am using the translator app built by me.",
+    "output": "Bonjour! J'utilise l'application de traducteur construite par moi.",
+    "model": "opus-mt-en-fr"
+  },
+  {
+    "src": "French",
+    "tgt": "Arabic",
+    "input": "Bonjour! J'utilise l'application de traducteur construite par moi.",
+    "output": "\u0645\u0631\u062d\u0628\u0627\u064b\u060c \u0623\u0646\u0627 \u0623\u0633\u062a\u062e\u062f\u0645 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0645\u062a\u0631\u062c\u0645 \u0627\u0644\u0630\u064a \u0628\u0646\u064a\u062a\u0647 \u0623\u0646\u0627",
+    "model": "opus-mt-en-ar"
+  }
+]
